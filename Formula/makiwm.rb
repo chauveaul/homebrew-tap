@@ -4,14 +4,14 @@
 class Makiwm < Formula
   desc "Niri-faithful scrollable-tiling window manager for macOS"
   homepage "https://github.com/chauveaul/makiwm"
-  version "0.1.0"
+  version "0.1.1"
   license "GPL-3.0-or-later"
 
   depends_on :macos
   depends_on arch: :arm64
 
-  url "https://github.com/chauveaul/makiwm/releases/download/v0.1.0/makiwm_0.1.0_darwin_arm64.tar.gz"
-  sha256 "ead0671e8d5595f9d1427eaf95d4c353555430bb85be42422824a7f691afd402"
+  url "https://github.com/chauveaul/makiwm/releases/download/v0.1.1/makiwm_0.1.1_darwin_arm64.tar.gz"
+  sha256 "43f216fb59f25519cb5f128091efafce7a24460cb4aa8fa63cd69f2b68b58289"
 
   def install
     bin.install "makiwm"
@@ -27,19 +27,18 @@ class Makiwm < Formula
 
   def caveats
     <<~EOS
-      Grant Accessibility and Input Monitoring permissions to your terminal or:
-        #{opt_bin}/makiwm
-
-      (Screen Recording is also recommended for live Overview thumbnails.)
-
-      Run a read-only check before starting live:
-        makiwm --dry-run
+      Run this once to check/grant macOS permissions and create your default config:
+        makiwm setup
 
       Start in the foreground:
         makiwm
 
       Or run as a background service:
-        brew services start makiwm
+        brew services start chauveaul/tap/makiwm
+
+      Note: If running via `brew services`, grant Accessibility & Input Monitoring to:
+        #{opt_bin}/makiwm
+      makiwm hot-attaches automatically once enabled (no restart required).
     EOS
   end
 
