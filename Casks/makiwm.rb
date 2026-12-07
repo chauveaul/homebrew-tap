@@ -1,6 +1,6 @@
 cask "makiwm" do
-  version "0.2.5"
-  sha256 "932ff231a81c3f78ccc4fe52702b37e23711bc2df0ae768f4a300f574e43ca4f"
+  version "0.2.6"
+  sha256 "3d8546fb9ef8df99d65f9e85a4994902c04e4cca1745f1a6c00a04e4f3cb98c2"
 
   url "https://github.com/chauveaul/makiwm/releases/download/v#{version}/makiwm_#{version}_darwin_arm64.app.zip"
   name "makiwm"
