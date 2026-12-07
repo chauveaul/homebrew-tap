@@ -1,6 +1,6 @@
 cask "makiwm" do
-  version "0.2.6"
-  sha256 "3d8546fb9ef8df99d65f9e85a4994902c04e4cca1745f1a6c00a04e4f3cb98c2"
+  version "0.3.0"
+  sha256 "3ecc9a46538de8290331f6fa7d3b5a2ed1a9d5df159164fce0b5f0083b935ceb"
 
   url "https://github.com/chauveaul/makiwm/releases/download/v#{version}/makiwm_#{version}_darwin_arm64.app.zip"
   name "makiwm"
@@ -34,8 +34,11 @@ cask "makiwm" do
       makiwm setup
 
     Launch makiwm.app from Spotlight/Applications or run `makiwm` in a terminal.
-    Tip: Create a self-signed Code Signing certificate named `makiwm-cert` in
-    Keychain Access once and Homebrew will automatically re-sign makiwm.app on
-    every upgrade so macOS TCC permissions persist permanently.
+
+    To keep Accessibility and Input Monitoring across upgrades, run once:
+      makiwm setup --sign
+    It signs makiwm.app with a local certificate (`makiwm-cert`), and Homebrew
+    re-signs with it on every upgrade. If permissions reset after an upgrade
+    anyway, run the same command again.
   EOS
 end
