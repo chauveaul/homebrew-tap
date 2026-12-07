@@ -1,8 +1,8 @@
 cask "makiwm" do
-  version "0.2.2"
-  sha256 "073cb6a37a460ec6a1b9b45931704e621763b9a27ffeddf1b9eeb06ca3a7e5fb"
+  version "0.2.4"
+  sha256 "8f5cd7d9d2d68799a80e1593ec2a5bc839dcfc5aa8204187cc31a1fb8e25bc73"
 
-  url "https://github.com/chauveaul/makiwm/releases/download/v0.2.2/makiwm_0.2.2_darwin_arm64.app.zip"
+  url "https://github.com/chauveaul/makiwm/releases/download/v0.2.4/makiwm_0.2.4_darwin_arm64.app.zip"
   name "makiwm"
   desc "Niri-faithful scrollable-tiling window manager for macOS"
   homepage "https://github.com/chauveaul/makiwm"
