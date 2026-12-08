@@ -4,8 +4,8 @@
 class Makiwm < Formula
   desc "Niri-faithful scrollable-tiling window manager"
   homepage "https://github.com/chauveaul/makiwm"
-  url "https://github.com/chauveaul/makiwm/releases/download/v0.4.4/makiwm_0.4.4_darwin_arm64.tar.gz"
-  sha256 "9eb1f0607ac790b9d16e269e975490913aff72089fe3531933b7d2fac817f0ef"
+  url "https://github.com/chauveaul/makiwm/releases/download/v0.4.5/makiwm_0.4.5_darwin_arm64.tar.gz"
+  sha256 "8bd8cc80223242de24585c0ee69fd3e69ad9d78a279388b08961ae2bda8e994f"
   license "GPL-3.0-or-later"
 
   depends_on arch: :arm64
