@@ -4,8 +4,8 @@
 class Makiwm < Formula
   desc "Niri-faithful scrollable-tiling window manager"
   homepage "https://github.com/chauveaul/makiwm"
-  url "https://github.com/chauveaul/makiwm/releases/download/v0.4.5/makiwm_0.4.5_darwin_arm64.tar.gz"
-  sha256 "8bd8cc80223242de24585c0ee69fd3e69ad9d78a279388b08961ae2bda8e994f"
+  url "https://github.com/chauveaul/makiwm/releases/download/v0.4.6/makiwm_0.4.6_darwin_arm64.tar.gz"
+  sha256 "5751ac8a832ac13f9316407b3db45fc365c2c5ecf4c0af33133ff194dc069669"
   license "GPL-3.0-or-later"
 
   depends_on arch: :arm64
@@ -13,6 +13,7 @@ class Makiwm < Formula
 
   def install
     bin.install "makiwm"
+    lib.install "libmakiwm_dock.dylib" if File.exist?("libmakiwm_dock.dylib")
   end
 
   service do
