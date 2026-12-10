@@ -1,6 +1,6 @@
 cask "noren" do
-  version "0.0.1"
-  sha256 "7e1173aeb2e7949f3f50c15ab167c053f72975cae97512e144f792cc24bb3fdc"
+  version "0.0.2"
+  sha256 "e9d8bc6f2da6b848e32d01f3556b05aff62ffe10c19e5c87ee15b2b1ac8b7c1b"
 
   url "https://github.com/chauveaul/Noren/releases/download/v#{version}/noren_#{version}_darwin_arm64.app.zip"
   name "noren"
