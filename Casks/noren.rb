@@ -7,6 +7,7 @@ cask "noren" do
   desc "Waybar-compatible status bar"
   homepage "https://github.com/chauveaul/Noren"
 
+  conflicts_with cask: "noren@beta"
   depends_on arch: :arm64
   depends_on macos: :ventura
 
