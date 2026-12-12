@@ -1,6 +1,6 @@
 cask "noren@beta" do
-  version "1.0.0-rc.1"
-  sha256 "38427e43626991b8bd14cfd1ae7bef22fab49b5b79ab7b7aca721b81aef1d0f9"
+  version "1.0.0-rc.2"
+  sha256 "be5d247615ae27b253d5010d9004dbead5307b9f34a8c66852ff7c93fb273a1b"
 
   url "https://github.com/chauveaul/Noren/releases/download/v#{version}/noren_#{version}_darwin_universal.app.zip"
   name "noren"
